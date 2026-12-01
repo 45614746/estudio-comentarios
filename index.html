@@ -5,39 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estudio Comentarios</title>
 <style>
-  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 16px; line-height: 1.6; color: #1f2328; background: #fff; }
-  h1 { font-size: 1.8rem; margin-bottom: .2rem; }
-  h2 { margin-top: 2rem; font-size: 1.25rem; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.6; color: #1f2328; background: #fff; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #d1d9e0; padding-bottom: 14px; }
+  nav a { margin-right: 14px; color: #0969da; }
+  .yt { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #1f2328; border: 1px solid #d1d9e0; border-radius: 8px; padding: 6px 10px; }
+  .yt svg { width: 28px; height: 20px; }
+  h1 { font-size: 1.8rem; margin: .6rem 0 .2rem; }
+  h2 { margin-top: 2.2rem; font-size: 1.3rem; }
   .sub { color: #59636e; margin-top: 0; }
   hr { border: 0; border-top: 1px solid #d1d9e0; margin: 2rem 0; }
+  a { color: #0969da; }
 </style>
 </head>
 <body>
+<header>
+  <nav><a href="#privacidad">Política de privacidad</a><a href="#condiciones">Condiciones del servicio</a><a href="#english">English</a></nav>
+  <span class="yt"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 6l7 4-7 4z" fill="#fff"/></svg>Usa los servicios de la API de YouTube</span>
+</header>
+
 <h1>Estudio Comentarios</h1>
-<p class="sub">Herramienta interna para gestionar canales propios de YouTube · Internal tool for managing one's own YouTube channels</p>
+<p class="sub">Herramienta interna para gestionar canales propios de YouTube · Internal tool for managing one's own YouTube channels · Uses YouTube API Services</p>
 
 <h2>Qué es</h2>
-<p>Estudio Comentarios es una herramienta privada que usa un único creador para administrar <strong>sus propios canales de YouTube</strong> mediante la API oficial de YouTube (YouTube Data API v3). Se ejecuta en el ordenador del propietario y sirve para:</p>
+<p>Estudio Comentarios es una herramienta privada que usa un único creador para administrar <strong>sus propios canales de YouTube</strong> mediante los servicios de la API de YouTube (YouTube Data API v3). Se ejecuta en el ordenador del propietario y sirve para:</p>
 <ul>
   <li>leer los comentarios publicados en los videos de sus canales y publicar respuestas revisadas por él;</li>
-  <li>completar los datos de sus propios videos (título, descripción, etiquetas, miniatura, subtítulos, listas) y programar su publicación.</li>
+  <li>subir sus propios videos, completar sus datos (título, descripción, etiquetas, miniatura, subtítulos, listas) y programar su publicación.</li>
 </ul>
-<p>No es un servicio público: no tiene usuarios externos ni ofrece funciones a terceros.</p>
+<p>No es un servicio público: no tiene usuarios externos ni ofrece funciones a terceros. Al usar esta herramienta se aceptan las <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a>.</p>
 
 <h2 id="privacidad">Política de privacidad</h2>
-<p><em>Última actualización: 30 de noviembre de 2026.</em></p>
+<p><em>Última actualización: 1 de diciembre de 2026.</em></p>
 <ul>
+  <li><strong>Servicios de la API de YouTube:</strong> esta herramienta usa los servicios de la API de YouTube. Al usarla se aplican también las <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a> y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a> (http://www.google.com/policies/privacy).</li>
   <li><strong>Usuarios:</strong> la única persona que autoriza y usa la aplicación es el propietario de los canales.</li>
-  <li><strong>Datos a los que accede:</strong> solo datos de los canales del propietario (sus videos y los comentarios públicos en esos videos), a través de los permisos de YouTube que el propietario concede.</li>
-  <li><strong>Almacenamiento:</strong> las claves de acceso y un registro mínimo (ID del comentario respondido, texto de la respuesta, ID y fecha programada de los videos) se guardan solo en el ordenador del propietario. No se suben a servidores propios ni se comparten.</li>
-  <li><strong>Terceros:</strong> no se venden, ceden ni comparten datos con terceros. No se usan con fines publicitarios.</li>
-  <li><strong>Revocar el acceso:</strong> el propietario puede retirar el permiso en cualquier momento en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-  <li>El uso de datos de YouTube se rige también por las <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a> y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</li>
+  <li><strong>Datos a los que accede:</strong> solo datos de los canales del propietario (sus videos y los comentarios públicos en esos videos), mediante los permisos de YouTube que el propietario concede con OAuth.</li>
+  <li><strong>Uso de los datos:</strong> responder comentarios en los videos propios y gestionar y programar los videos propios. Nada más.</li>
+  <li><strong>Almacenamiento:</strong> las claves de acceso y un registro mínimo (ID del comentario respondido, texto de la respuesta, ID y fecha programada de los videos) se guardan solo en el ordenador del propietario. No se suben a servidores ni se comparten.</li>
+  <li><strong>Terceros:</strong> no se venden, ceden ni comparten datos con terceros. No se usan con fines publicitarios. No se usan cookies.</li>
+  <li><strong>Eliminación de datos:</strong> los datos guardados se borran eliminando la carpeta local de la herramienta; las claves de acceso se borran eliminando la carpeta de credenciales. Los datos obtenidos de la API se actualizan o borran en un plazo máximo de 30 días. El acceso puede revocarse en cualquier momento en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (página de configuración de seguridad de Google: https://security.google.com/settings/security/permissions).</li>
+  <li><strong>Contacto:</strong> mediante el correo de asistencia indicado en la pantalla de consentimiento de Google.</li>
+</ul>
+
+<h2 id="condiciones">Condiciones del servicio</h2>
+<ul>
+  <li>Estudio Comentarios es una herramienta de uso interno y personal del propietario de los canales; no se ofrece a terceros.</li>
+  <li>Quien la usa acepta las <a href="https://www.youtube.com/t/terms">Condiciones del Servicio de YouTube</a> y cumple las Políticas para Desarrolladores de los servicios de la API de YouTube.</li>
+  <li>La herramienta solo actúa sobre canales y videos de los que el usuario es propietario o administrador.</li>
+  <li>Se ofrece tal cual, sin garantías; el propietario es responsable del contenido que publica.</li>
 </ul>
 
 <hr>
 
-<h2>Privacy policy (English)</h2>
-<p>Estudio Comentarios is a private tool used by a single creator to manage <strong>their own YouTube channels</strong> via the YouTube Data API v3. The only user is the channel owner. It accesses only data of the owner's channels (their videos and public comments on them), stores access keys and a minimal log only on the owner's computer, and never sells or shares data with third parties. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Use of YouTube data is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2 id="english">English</h2>
+<p><strong>Privacy policy.</strong> Estudio Comentarios uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> also applies. It is a private tool used by a single creator to manage <strong>their own YouTube channels</strong>. The only user is the channel owner. It accesses only data of the owner's channels (their videos and public comments on them), stores access keys and a minimal log only on the owner's computer, uses no cookies, and never sells or shares data with third parties. Stored data is deleted by removing the local tool and credentials folders, and API data is refreshed or deleted within 30 days. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p><strong>Terms of service.</strong> Internal, personal tool of the channel owner; not offered to third parties. Users agree to the YouTube Terms of Service and comply with the YouTube API Services Developer Policies. It acts only on channels and videos owned or managed by the user. Provided as is, without warranty.</p>
 </body>
 </html>
